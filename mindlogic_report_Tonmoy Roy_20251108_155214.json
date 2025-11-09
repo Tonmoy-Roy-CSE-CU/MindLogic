@@ -1,0 +1,31 @@
+{
+  "user_id": "Tonmoy Roy",
+  "timestamp": "2025-11-08T15:52:14.791250",
+  "symptoms": {
+    "stress_level": "high",
+    "sleep_hours": 5.0,
+    "mood_swings": "moderate",
+    "motivation": "moderate",
+    "work_interest": "low",
+    "social_interaction": "low",
+    "worry_frequency": "high",
+    "coping_difficulty": "moderate"
+  },
+  "conditions": [
+    {
+      "condition": "mild_stress",
+      "confidence": 0.65,
+      "evidence": "[simulated]"
+    }
+  ],
+  "recommendations": [
+    {
+      "condition": "mild_stress",
+      "urgency": "low",
+      "interventions": [
+        "Practice relaxation",
+        "Maintain sleep schedule"
+      ]
+    }
+  ]
+}

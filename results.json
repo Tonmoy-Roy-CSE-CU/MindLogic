@@ -1,0 +1,2060 @@
+{
+  "summary": {
+    "total_users": 100,
+    "users_with_conditions": 76,
+    "percentage_affected": 76.0,
+    "conditions": {
+      "healthy": {
+        "count": 38,
+        "percentage": 38.0,
+        "avg_confidence": 0.8070175438596492,
+        "min_confidence": 0.6966666666666667,
+        "max_confidence": 0.9
+      },
+      "depression": {
+        "count": 38,
+        "percentage": 38.0,
+        "avg_confidence": 0.5748157894736841,
+        "min_confidence": 0.5509999999999999,
+        "max_confidence": 0.598
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "user_id": "user_001",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.75,
+          "evidence": "['low_stress(0.32)', 'stable_mood(0.13)', 'good_social(0.7)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_002",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7766666666666667,
+          "evidence": "['low_stress(0.2)', 'stable_mood(0.11)', 'good_social(0.64)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_003",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_004",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.9,
+          "evidence": "['low_stress(0.06)', 'stable_mood(0.18)', 'good_social(0.94)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_005",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.564,
+          "evidence": "['low_work_interest(0.11)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.25)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_006",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.579,
+          "evidence": "['low_work_interest(0.06)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.15)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_007",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_008",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.79,
+          "evidence": "['low_stress(0.3)', 'stable_mood(0.11)', 'good_social(0.78)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_009",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_010",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8233333333333333,
+          "evidence": "['low_stress(0.27)', 'stable_mood(0.08)', 'good_social(0.82)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_011",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_012",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_013",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8366666666666666,
+          "evidence": "['low_stress(0.19)', 'stable_mood(0.28)', 'good_social(0.98)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_014",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8500000000000001,
+          "evidence": "['low_stress(0.17)', 'stable_mood(0.18)', 'good_social(0.9)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_015",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_016",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.587,
+          "evidence": "['low_work_interest(0.13)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.0)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_017",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_018",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_019",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8166666666666668,
+          "evidence": "['low_stress(0.28)', 'stable_mood(0.06)', 'good_social(0.79)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_020",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.82,
+          "evidence": "['low_stress(0.27)', 'stable_mood(0.22)', 'good_social(0.95)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_021",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.557,
+          "evidence": "['low_work_interest(0.22)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.21)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_022",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.573,
+          "evidence": "['low_work_interest(0.0)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.27)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_023",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8166666666666668,
+          "evidence": "['low_stress(0.21)', 'stable_mood(0.19)', 'good_social(0.85)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_024",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.557,
+          "evidence": "['low_work_interest(0.22)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.21)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_025",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7133333333333334,
+          "evidence": "['low_stress(0.21)', 'stable_mood(0.32)', 'good_social(0.67)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_026",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8233333333333334,
+          "evidence": "['low_stress(0.2)', 'stable_mood(0.24)', 'good_social(0.91)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_027",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.567,
+          "evidence": "['low_work_interest(0.17)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.16)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_028",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_029",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8666666666666666,
+          "evidence": "['low_stress(0.16)', 'stable_mood(0.12)', 'good_social(0.88)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_030",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.563,
+          "evidence": "['low_work_interest(0.28)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.09)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_031",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.86,
+          "evidence": "['low_stress(0.16)', 'stable_mood(0.17)', 'good_social(0.91)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_032",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5680000000000001,
+          "evidence": "['low_work_interest(0.1)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.22)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_033",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.77,
+          "evidence": "['low_stress(0.13)', 'stable_mood(0.35)', 'good_social(0.79)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_034",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8000000000000002,
+          "evidence": "['low_stress(0.13)', 'stable_mood(0.16)', 'good_social(0.69)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_035",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8000000000000002,
+          "evidence": "['low_stress(0.15)', 'stable_mood(0.21)', 'good_social(0.76)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_036",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.598,
+          "evidence": "['low_work_interest(0.0)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.02)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_037",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7666666666666666,
+          "evidence": "['low_stress(0.3)', 'stable_mood(0.06)', 'good_social(0.66)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_038",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.585,
+          "evidence": "['low_work_interest(0.15)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.0)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_039",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7266666666666667,
+          "evidence": "['low_stress(0.21)', 'stable_mood(0.27)', 'good_social(0.66)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_040",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5760000000000001,
+          "evidence": "['low_work_interest(0.06)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.18)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_041",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5509999999999999,
+          "evidence": "['low_work_interest(0.24)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.25)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_042",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.589,
+          "evidence": "['low_work_interest(0.11)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.0)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_043",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_044",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_045",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.585,
+          "evidence": "['low_work_interest(0.08)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.07)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_046",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8366666666666666,
+          "evidence": "['low_stress(0.16)', 'stable_mood(0.33)', 'good_social(1.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_047",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5740000000000001,
+          "evidence": "['low_work_interest(0.04)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.22)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_048",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.591,
+          "evidence": "['low_work_interest(0.0)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.09)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_049",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7333333333333333,
+          "evidence": "['low_stress(0.29)', 'stable_mood(0.11)', 'good_social(0.6)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_050",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_051",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7966666666666667,
+          "evidence": "['low_stress(0.11)', 'stable_mood(0.17)', 'good_social(0.67)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_052",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.571,
+          "evidence": "['low_work_interest(0.11)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.18)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_053",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.594,
+          "evidence": "['low_work_interest(0.04)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.02)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_054",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_055",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_056",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.576,
+          "evidence": "['low_work_interest(0.21)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.03)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_057",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_058",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5899999999999999,
+          "evidence": "['low_work_interest(0.03)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.07)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_059",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.6966666666666667,
+          "evidence": "['low_stress(0.31)', 'stable_mood(0.3)', 'good_social(0.7)']"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_060",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_061",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5780000000000001,
+          "evidence": "['low_work_interest(0.15)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.07)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_062",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8966666666666666,
+          "evidence": "['low_stress(0.1)', 'stable_mood(0.12)', 'good_social(0.91)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_063",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.577,
+          "evidence": "['low_work_interest(0.07)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.16)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_064",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5680000000000001,
+          "evidence": "['low_work_interest(0.1)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.22)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_065",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7666666666666666,
+          "evidence": "['low_stress(0.2)', 'stable_mood(0.22)', 'good_social(0.72)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_066",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8000000000000002,
+          "evidence": "['low_stress(0.18)', 'stable_mood(0.16)', 'good_social(0.74)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_067",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.566,
+          "evidence": "['low_work_interest(0.28)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.06)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_068",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_069",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7766666666666667,
+          "evidence": "['low_stress(0.3)', 'stable_mood(0.19)', 'good_social(0.82)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_070",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_071",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8333333333333334,
+          "evidence": "['low_stress(0.31)', 'stable_mood(0.16)', 'good_social(0.97)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_072",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8866666666666667,
+          "evidence": "['low_stress(0.03)', 'stable_mood(0.16)', 'good_social(0.85)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_073",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7866666666666666,
+          "evidence": "['low_stress(0.12)', 'stable_mood(0.32)', 'good_social(0.8)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_074",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8266666666666667,
+          "evidence": "['low_stress(0.11)', 'stable_mood(0.3)', 'good_social(0.89)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_075",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.587,
+          "evidence": "['low_work_interest(0.13)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.0)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_076",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.588,
+          "evidence": "['low_work_interest(0.1)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.02)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_077",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7866666666666667,
+          "evidence": "['low_stress(0.2)', 'stable_mood(0.19)', 'good_social(0.75)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_078",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_079",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_080",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.57,
+          "evidence": "['low_work_interest(0.24)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.06)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_081",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_082",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5599999999999999,
+          "evidence": "['low_work_interest(0.05)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.35)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_083",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8300000000000001,
+          "evidence": "['low_stress(0.22)', 'stable_mood(0.1)', 'good_social(0.81)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_084",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_085",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.589,
+          "evidence": "['low_work_interest(0.05)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.06)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_086",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.569,
+          "evidence": "['low_work_interest(0.01)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.3)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_087",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7733333333333333,
+          "evidence": "['low_stress(0.21)', 'stable_mood(0.35)', 'good_social(0.88)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_088",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8666666666666667,
+          "evidence": "['low_stress(0.2)', 'stable_mood(0.0)', 'good_social(0.8)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_089",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.8333333333333334,
+          "evidence": "['low_stress(0.21)', 'stable_mood(0.03)', 'good_social(0.74)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_090",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.569,
+          "evidence": "['low_work_interest(0.23)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.08)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_091",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5609999999999999,
+          "evidence": "['low_work_interest(0.19)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.2)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_092",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5780000000000001,
+          "evidence": "['low_work_interest(0.0)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.22)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_093",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_094",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.89,
+          "evidence": "['low_stress(0.16)', 'stable_mood(0.16)', 'good_social(0.99)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_095",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.567,
+          "evidence": "['low_work_interest(0.17)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.16)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_096",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.571,
+          "evidence": "['low_work_interest(0.01)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.28)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_097",
+      "symptoms_loaded": 8,
+      "conditions": [],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_098",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "healthy",
+          "confidence": 0.7433333333333333,
+          "evidence": "['low_stress(0.25)', 'stable_mood(0.12)', 'good_social(0.6)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "healthy",
+          "urgency": "maintenance",
+          "interventions": [
+            "Maintain current positive mental health habits",
+            "Continue regular exercise, social connections, and stress management",
+            "Practice preventive self-care: adequate sleep, balanced nutrition, mindfulness",
+            "Stay connected with supportive relationships",
+            "Monitor for any changes in mood or stress levels",
+            "Consider periodic mental health check-ins or wellness assessments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_099",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5780000000000001,
+          "evidence": "['low_work_interest(0.0)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.22)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    },
+    {
+      "user_id": "user_100",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.5720000000000001,
+          "evidence": "['low_work_interest(0.1)', 'low_hobby_engagement(0.0)', 'reduced_pleasure(0.0)', 'low_motivation(0.18)', 'low_energy(0.0)', 'low_initiative(0.0)']"
+        }
+      ],
+      "recommendations": [
+        {
+          "condition": "depression",
+          "urgency": "mild",
+          "interventions": [
+            "Consult with a mental health professional (psychologist or psychiatrist)",
+            "Consider evidence-based therapies: Cognitive Behavioral Therapy (CBT) or Interpersonal Therapy (IPT)",
+            "Establish a daily routine with consistent sleep-wake times",
+            "Engage in behavioral activation: schedule pleasant activities daily",
+            "Increase physical activity: aim for 30 minutes of exercise 3-5 times per week",
+            "Break tasks into small, manageable steps; celebrate small accomplishments"
+          ]
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "total_users_analyzed": 100,
+    "prolog_engine": "active"
+  }
+}

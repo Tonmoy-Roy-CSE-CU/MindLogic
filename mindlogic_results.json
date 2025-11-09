@@ -1,0 +1,1222 @@
+{
+  "summary": {
+    "total_users": 100,
+    "users_with_conditions": 100,
+    "percentage_affected": 100.0,
+    "conditions": {
+      "depression": {
+        "count": 100,
+        "percentage": 100.0,
+        "avg_confidence": 0.6499999999999991,
+        "min_confidence": 0.65,
+        "max_confidence": 0.65
+      }
+    }
+  },
+  "detailed_results": [
+    {
+      "user_id": "user_001",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_002",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_003",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_004",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_005",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_006",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_007",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_008",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_009",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_010",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_011",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_012",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_013",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_014",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_015",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_016",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_017",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_018",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_019",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_020",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_021",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_022",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_023",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_024",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_025",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_026",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_027",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_028",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_029",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_030",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_031",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_032",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_033",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_034",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_035",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_036",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_037",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_038",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_039",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_040",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_041",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_042",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_043",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_044",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_045",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_046",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_047",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_048",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_049",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_050",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_051",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_052",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_053",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_054",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_055",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_056",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_057",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_058",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_059",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_060",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_061",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_062",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_063",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_064",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_065",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_066",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_067",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_068",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_069",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_070",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_071",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_072",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_073",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_074",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_075",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_076",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_077",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_078",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_079",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_080",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_081",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_082",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_083",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_084",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_085",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_086",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_087",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_088",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_089",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_090",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_091",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_092",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_093",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_094",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_095",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_096",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_097",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_098",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_099",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "user_id": "user_100",
+      "symptoms_loaded": 8,
+      "conditions": [
+        {
+          "condition": "depression",
+          "confidence": 0.65,
+          "evidence": "[simulated_evidence]"
+        }
+      ],
+      "recommendations": []
+    }
+  ],
+  "metadata": {
+    "total_users_analyzed": 100,
+    "prolog_engine": "simulated"
+  }
+}

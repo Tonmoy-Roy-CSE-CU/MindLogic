@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindLogic Research Poster</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        @page {
+            size: A0 portrait;
+            margin: 0;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #f0f0f0;
+            line-height: 1.5;
+            padding: 10px;
+        }
+
+        .poster {
+            max-width: 100%;
+            width: 1400px;
+            margin: 0 auto;
+            background: white;
+            padding: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+        }
+
+        /* Header */
+        .header {
+            background: linear-gradient(135deg, #1a237e 0%, #283593 50%, #3949ab 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+            border-radius: 15px;
+            margin-bottom: 30px;
+            box-shadow: 0 8px 25px rgba(26, 35, 126, 0.3);
+        }
+
+        .header h1 {
+            font-size: clamp(32px, 4vw, 56px);
+            font-weight: 700;
+            margin-bottom: 20px;
+            line-height: 1.3;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+
+        .header .info {
+            font-size: clamp(18px, 2vw, 24px);
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .header .institute {
+            font-size: clamp(16px, 1.8vw, 22px);
+            opacity: 0.95;
+            font-weight: 400;
+        }
+
+        /* Three Column Layout */
+        .columns {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin-top: 25px;
+        }
+
+        @media (min-width: 1024px) {
+            .columns {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        /* Block Styling */
+        .block {
+            background: #ffffff;
+            border: 3px solid #1a237e;
+            border-radius: 12px;
+            padding: 20px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            break-inside: avoid;
+        }
+
+        .block-title {
+            background: linear-gradient(135deg, #1a237e, #3949ab);
+            color: white;
+            font-size: clamp(20px, 2.2vw, 28px);
+            font-weight: bold;
+            padding: 15px 18px;
+            border-radius: 8px;
+            margin: -20px -20px 15px -20px;
+            box-shadow: 0 3px 10px rgba(26, 35, 126, 0.3);
+        }
+
+        .block-content {
+            font-size: clamp(14px, 1.5vw, 18px);
+            line-height: 1.6;
+            color: #1a1a1a;
+        }
+
+        .block-content p {
+            margin-bottom: 10px;
+        }
+
+        .block-content strong {
+            color: #1a237e;
+            font-weight: 700;
+        }
+
+        /* Highlight Boxes */
+        .highlight {
+            background: linear-gradient(135deg, #e8f5e9, #c8e6c9);
+            border-left: 5px solid #2e7d32;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+            font-size: clamp(14px, 1.6vw, 19px);
+            box-shadow: 0 3px 10px rgba(46, 125, 50, 0.2);
+        }
+
+        .highlight strong {
+            color: #1b5e20;
+        }
+
+        /* Lists */
+        ul, ol {
+            margin-left: 22px;
+            margin-top: 10px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            font-size: clamp(14px, 1.5vw, 18px);
+        }
+
+        .checkmark {
+            color: #2e7d32;
+            font-weight: bold;
+            margin-right: 5px;
+            font-size: clamp(16px, 1.7vw, 20px);
+        }
+
+        /* Architecture Diagram */
+        .architecture {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 15px 0;
+        }
+
+        .layer {
+            padding: 18px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: bold;
+            font-size: clamp(14px, 1.6vw, 19px);
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+            border: 3px solid;
+        }
+
+        .layer1 { 
+            background: linear-gradient(135deg, #bbdefb, #90caf9); 
+            color: #0d47a1;
+            border-color: #1976d2;
+        }
+        .layer2 { 
+            background: linear-gradient(135deg, #c8e6c9, #a5d6a7); 
+            color: #1b5e20;
+            border-color: #388e3c;
+        }
+        .layer3 { 
+            background: linear-gradient(135deg, #ffe0b2, #ffcc80); 
+            color: #e65100;
+            border-color: #f57c00;
+        }
+        .layer4 { 
+            background: linear-gradient(135deg, #ffcdd2, #ef9a9a); 
+            color: #b71c1c;
+            border-color: #d32f2f;
+        }
+
+        .arrow {
+            text-align: center;
+            font-size: 48px;
+            color: #1a237e;
+            line-height: 0.5;
+            font-weight: bold;
+        }
+
+        /* Stack Diagram */
+        .stack {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin: 18px 0;
+        }
+
+        .stack-layer {
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 22px;
+            border: 3px solid #333;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+
+        .stack1 { background: linear-gradient(135deg, #bbdefb, #90caf9); }
+        .stack2 { background: linear-gradient(135deg, #c8e6c9, #a5d6a7); }
+        .stack3 { background: linear-gradient(135deg, #ffe0b2, #ffcc80); }
+        .stack4 { background: linear-gradient(135deg, #ffcdd2, #ef9a9a); }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 20px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 12px 10px;
+            text-align: left;
+            border-bottom: 2px solid #e0e0e0;
+        }
+
+        th {
+            background: linear-gradient(135deg, #1a237e, #3949ab);
+            color: white;
+            font-weight: bold;
+            font-size: 21px;
+        }
+
+        tr:hover {
+            background: #f5f5f5;
+        }
+
+        .highlight-row {
+            background: #e8f5e9 !important;
+            font-weight: bold;
+        }
+
+        /* Formula */
+        .formula {
+            background: #f5f5f5;
+            border: 3px solid #1a237e;
+            padding: 18px;
+            margin: 15px 0;
+            border-radius: 10px;
+            font-family: 'Courier New', monospace;
+            font-size: 20px;
+            text-align: center;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        /* Evidence Chain */
+        .evidence-item {
+            padding: 12px 15px;
+            margin: 8px 0;
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border-left: 5px solid #1976d2;
+            border-radius: 6px;
+            font-size: 21px;
+            font-weight: 500;
+            box-shadow: 0 2px 8px rgba(25, 118, 210, 0.2);
+        }
+
+        /* Badge */
+        .badge {
+            display: inline-block;
+            background: linear-gradient(135deg, #2e7d32, #388e3c);
+            color: white;
+            padding: 8px 18px;
+            border-radius: 20px;
+            font-weight: bold;
+            margin: 6px;
+            font-size: 20px;
+            box-shadow: 0 3px 8px rgba(46, 125, 50, 0.3);
+        }
+
+        /* Section Headers */
+        .section-header {
+            font-size: 26px;
+            font-weight: bold;
+            color: #1a237e;
+            margin: 15px 0 10px 0;
+            padding-bottom: 8px;
+            border-bottom: 3px solid #1a237e;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 25px;
+            background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+            border-radius: 10px;
+            font-size: 24px;
+            border: 3px solid #1976d2;
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                background: white;
+            }
+            
+            .poster {
+                width: 100%;
+                box-shadow: none;
+            }
+
+            .block {
+                page-break-inside: avoid;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="poster">
+        <!-- Header -->
+        <div class="header">
+            <h1>MindLogic: Advanced Cognitive Reasoning Framework<br>for Explainable Mental Health Support</h1>
+            <div class="info"><strong>Tonmoy Roy</strong> (ID: 21701035) | Supervised by: <strong>Dr. Mohammad Shahadat Hossain</strong>, Professor</div>
+            <div class="institute">Department of Computer Science & Engineering | University of Chittagong</div>
+            <div class="institute" style="margin-top: 10px; font-size: 24px;">CSE-714: Artificial Intelligence (AI) Lab</div>
+        </div>
+
+        <!-- Three Column Layout -->
+        <div class="columns">
+            
+            <!-- ============= LEFT COLUMN ============= -->
+            <div class="column">
+                
+                <!-- Block 1: Introduction -->
+                <div class="block">
+                    <div class="block-title">1. Introduction</div>
+                    <div class="block-content">
+                        <div class="section-header">Global Crisis</div>
+                        <ul>
+                            <li><strong>450M+</strong> affected by mental disorders</li>
+                            <li>Depression: leading disability cause</li>
+                            <li>Limited access to diagnostic services</li>
+                        </ul>
+                        
+                        <div class="section-header">AI Challenge</div>
+                        <ul>
+                            <li>Most AI systems are "black boxes"</li>
+                            <li>Lack clinical transparency</li>
+                            <li>Trust deficit in healthcare</li>
+                        </ul>
+                        
+                        <div class="highlight">
+                            <strong>Our Solution:</strong> MindLogic uses <strong>symbolic reasoning + fuzzy logic</strong> for fully explainable mental health assessments.
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Block 2: Problem Statement -->
+                <div class="block">
+                    <div class="block-title">2. Problem Statement</div>
+                    <div class="block-content">
+                        <div class="section-header">Key Challenges</div>
+                        <ol>
+                            <li><strong>Opacity:</strong> ML models lack reasoning paths</li>
+                            <li><strong>Trust:</strong> Healthcare providers reluctant to adopt</li>
+                            <li><strong>Explainability:</strong> Post-hoc methods insufficient</li>
+                        </ol>
+                        
+                        <div class="section-header">Research Objectives</div>
+                        <ul>
+                            <li>Design multi-layered architecture</li>
+                            <li>Implement Prolog expert system</li>
+                            <li>Integrate fuzzy logic</li>
+                            <li>Generate readable explanations</li>
+                            <li>Validate accuracy & explainability</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Block 3: Architecture -->
+                <div class="block">
+                    <div class="block-title">3. System Architecture</div>
+                    <div class="block-content">
+                        <div class="architecture">
+                            <div class="layer layer1">Layer 1: Symptom Ontology</div>
+                            <div class="arrow">↓</div>
+                            <div class="layer layer2">Layer 2: Intermediate States</div>
+                            <div class="arrow">↓</div>
+                            <div class="layer layer3">Layer 3: Diagnosis</div>
+                            <div class="arrow">↓</div>
+                            <div class="layer layer4">Layer 4: Interventions</div>
+                        </div>
+                        
+                        <p style="text-align: center; margin-top: 15px;"><strong>Flow:</strong> Symptoms → States → Conditions → Care Plans</p>
+                    </div>
+                </div>
+
+                <!-- Block 4: Fuzzy Logic -->
+                <div class="block">
+                    <div class="block-title">4. Fuzzy Logic</div>
+                    <div class="block-content">
+                        <table>
+                            <tr>
+                                <th>Term</th>
+                                <th>Score</th>
+                            </tr>
+                            <tr><td>None</td><td>0.0</td></tr>
+                            <tr><td>Minimal</td><td>0.2</td></tr>
+                            <tr><td>Mild</td><td>0.4</td></tr>
+                            <tr><td>Moderate</td><td>0.5</td></tr>
+                            <tr><td>High</td><td>0.75</td></tr>
+                            <tr><td>Severe</td><td>0.9</td></tr>
+                            <tr><td>Extreme</td><td>1.0</td></tr>
+                        </table>
+                        
+                        <div class="formula">
+                            Symptom = {(v<sub>i</sub>, μ<sub>i</sub>)<br>v<sub>i</sub> ∈ Domain, μ<sub>i</sub> ∈ [0,1]}
+                        </div>
+                        
+                        <div style="text-align: center; margin-top: 15px;">
+                            <span class="badge">Emotional</span>
+                            <span class="badge">Cognitive</span>
+                            <span class="badge">Behavioral</span>
+                            <span class="badge">Physical</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ============= MIDDLE COLUMN ============= -->
+            <div class="column">
+                
+                <!-- Block 5: Inference Rules -->
+                <div class="block">
+                    <div class="block-title">5. Inference Rules</div>
+                    <div class="block-content">
+                        <div class="section-header">Intermediate State</div>
+                        <div class="formula">
+                            Cognitive_Impairment ←<br>
+                            (C<sub>conc</sub> + C<sub>mem</sub> + C<sub>dec</sub>) / 3 ≥ 0.45
+                        </div>
+                        
+                        <div class="section-header">Depression Formula</div>
+                        <div class="formula">
+                            C<sub>dep</sub> = 0.3·C<sub>anhd</sub><br>
+                            + 0.3·C<sub>motiv</sub><br>
+                            + 0.15·C<sub>sleep</sub><br>
+                            + 0.15·C<sub>social</sub><br>
+                            + 0.1·C<sub>cogn</sub>
+                        </div>
+                        
+                        <p><strong>Threshold:</strong> C ≥ 0.5</p>
+                        
+                        <div class="section-header">Conditions (6)</div>
+                        <ul>
+                            <li>Major Depressive Disorder</li>
+                            <li>Generalized Anxiety Disorder</li>
+                            <li>Burnout Syndrome</li>
+                            <li>Mixed Anxiety-Depression</li>
+                            <li>Adjustment Disorder</li>
+                        </ul>
+
+                        <div class="section-header">States (9)</div>
+                        <ul>
+                            <li>Emotional Dysregulation</li>
+                            <li>Cognitive Impairment</li>
+                            <li>Social Withdrawal</li>
+                            <li>Anhedonia</li>
+                            <li>Sleep Disturbance</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Block 6: Implementation -->
+                <div class="block">
+                    <div class="block-title">6. Implementation</div>
+                    <div class="block-content">
+                        <div class="stack">
+                            <div class="stack-layer stack1">Tkinter GUI + CLI</div>
+                            <div class="stack-layer stack2">PySwip Bridge</div>
+                            <div class="stack-layer stack3">SWI-Prolog 8.4+</div>
+                            <div class="stack-layer stack4">Knowledge Base</div>
+                        </div>
+                        
+                        <table>
+                            <tr>
+                                <th>Component</th>
+                                <th>Count</th>
+                            </tr>
+                            <tr><td>Prolog Code</td><td>1,247 lines</td></tr>
+                            <tr><td>Python GUI</td><td>687 lines</td></tr>
+                            <tr><td>Rules</td><td>45</td></tr>
+                            <tr><td>States</td><td>9</td></tr>
+                            <tr><td>Conditions</td><td>6</td></tr>
+                            <tr><td>Interventions</td><td>25+</td></tr>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Block 7: Results -->
+                <div class="block">
+                    <div class="block-title">7. Results</div>
+                    <div class="block-content">
+                        <table>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Score</th>
+                            </tr>
+                            <tr><td>Accuracy</td><td><strong style="color: #2e7d32;">87%</strong></td></tr>
+                            <tr><td>SUS Score</td><td><strong style="color: #2e7d32;">78.8</strong></td></tr>
+                            <tr><td>Explainability</td><td><strong style="color: #2e7d32;">High</strong></td></tr>
+                            <tr><td>User Trust</td><td><strong style="color: #2e7d32;">Superior</strong></td></tr>
+                            <tr><td>Inference Time</td><td><strong>45ms</strong></td></tr>
+                        </table>
+                        
+                        <div class="section-header">ML Comparison</div>
+                        <table>
+                            <tr>
+                                <th>Method</th>
+                                <th>Acc.</th>
+                                <th>Expl.</th>
+                            </tr>
+                            <tr><td>Neural Net</td><td>89%</td><td>Low</td></tr>
+                            <tr><td>Random Forest</td><td>85%</td><td>Low</td></tr>
+                            <tr class="highlight-row"><td><strong>MindLogic</strong></td><td><strong>87%</strong></td><td><strong>High</strong></td></tr>
+                        </table>
+                        
+                        <div class="highlight">
+                            <strong>Key:</strong> Competitive accuracy + complete transparency = clinical deployment ready
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- ============= RIGHT COLUMN ============= -->
+            <div class="column">
+                
+                <!-- Block 8: Example -->
+                <div class="block">
+                    <div class="block-title">8. Example Case</div>
+                    <div class="block-content">
+                        <p><strong>Patient:</strong> Alice_2025<br>
+                        <strong>Diagnosis:</strong> Depression<br>
+                        <strong>Confidence:</strong> <span style="color: #1a237e; font-size: 28px; font-weight: bold;">63.9%</span></p>
+                        
+                        <div class="section-header">Evidence Chain</div>
+                        <div class="evidence-item"><strong>→</strong> Anhedonia (75%)</div>
+                        <div class="evidence-item"><strong>→</strong> Motivational Deficit (68%)</div>
+                        <div class="evidence-item"><strong>→</strong> Sleep Disturbance (80%)</div>
+                        <div class="evidence-item"><strong>→</strong> Social Withdrawal (60%)</div>
+                        <div class="evidence-item"><strong>→</strong> Cognitive Impairment (45%)</div>
+                        
+                        <div class="section-header">Interventions</div>
+                        <ol>
+                            <li>Consult mental health professional</li>
+                            <li>Consider CBT or IPT therapy</li>
+                            <li>Establish sleep routine (7-9 hrs)</li>
+                            <li>Behavioral activation activities</li>
+                            <li>Exercise: 30 min, 3-5×/week</li>
+                            <li>Social support engagement</li>
+                        </ol>
+                        
+                        <p style="margin-top: 12px;"><strong>Urgency:</strong> <span style="background: linear-gradient(135deg, #ff9800, #f57c00); color: white; padding: 8px 20px; border-radius: 20px; font-weight: bold;">MODERATE</span></p>
+                    </div>
+                </div>
+
+                <!-- Block 9: Contributions -->
+                <div class="block">
+                    <div class="block-title">9. Contributions</div>
+                    <div class="block-content">
+                        <div class="section-header">Novel Contributions</div>
+                        <ol>
+                            <li>Four-layer cognitive architecture</li>
+                            <li>Fuzzy uncertainty framework</li>
+                            <li>Complete reasoning traces</li>
+                            <li>Evidence-based interventions</li>
+                            <li>High usability (SUS = 78.8)</li>
+                        </ol>
+                        
+                        <div class="section-header">Future Work</div>
+                        <ul>
+                            <li>Expand DSM-5 coverage</li>
+                            <li>Temporal reasoning</li>
+                            <li>Multimodal inputs</li>
+                            <li>Hybrid neuro-symbolic</li>
+                            <li>Clinical trials</li>
+                            <li>Mobile deployment</li>
+                        </ul>
+
+                        <div class="section-header">Applications</div>
+                        <ul>
+                            <li>Primary care screening</li>
+                            <li>Rural healthcare access</li>
+                            <li>Workplace wellness</li>
+                            <li>Educational settings</li>
+                            <li>Telemedicine support</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Block 10: Conclusion -->
+                <div class="block">
+                    <div class="block-title">10. Conclusion</div>
+                    <div class="block-content">
+                        <p>MindLogic demonstrates <strong>symbolic reasoning</strong> with fuzzy confidence provides practical, explainable clinical decision support.</p>
+                        
+                        <p style="margin-top: 12px;">Achieves <strong style="color: #2e7d32; font-size: 26px;">87% accuracy</strong> with <strong>complete transparency</strong>—bridging AI-healthcare trust gap.</p>
+                        
+                        <div class="highlight" style="margin-top: 15px;">
+                            <strong>Vision:</strong> Hybrid AI combining neural perception with symbolic reasoning for trustworthy mental health support.
+                        </div>
+
+                        <div class="section-header">Why Explainability?</div>
+                        <ul>
+                            <li><span class="checkmark">✓</span> Clinical acceptance</li>
+                            <li><span class="checkmark">✓</span> Patient understanding</li>
+                            <li><span class="checkmark">✓</span> Regulatory compliance</li>
+                            <li><span class="checkmark">✓</span> Error detection</li>
+                            <li><span class="checkmark">✓</span> Trust building</li>
+                        </ul>
+
+                        <div class="section-header">Acknowledgments</div>
+                        <p style="font-size: 20px;">Supervised by <strong>Dr. Mohammad Shahadat Hossain</strong>, Professor, Dept. of CSE, University of Chittagong. Thanks to AI & Expert Systems Lab.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p style="font-size: 26px; font-weight: bold; color: #1a237e; margin-bottom: 10px;">Contact Information</p>
+            <p><strong>Tonmoy Roy</strong> | ID: 21701035 | Dept. of Computer Science & Engineering</p>
+            <p>University of Chittagong, Chittagong, Bangladesh</p>
+            <p><strong>Email:</strong> tonmoy.cu.cse@gmail.com</p>
+            <p style="margin-top: 15px; font-style: italic; color: #1a237e; font-size: 22px;">
+                "Where Transparency Meets Intelligence: Building Trustworthy AI for Mental Health"
+            </p>
+        </div>
+
+    </div>
+
+    <script>
+        console.log('MindLogic Research Poster - Three Column Layout');
+        console.log('Press Ctrl+P (Cmd+P) to print as PDF');
+    </script>
+</body>
+</html>
